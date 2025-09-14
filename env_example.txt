@@ -1,0 +1,9 @@
+# Token del bot de Discord
+DISCORD_TOKEN=tu_token_aqui
+
+# ID de la aplicación de Discord (para comandos slash)
+APPLICATION_ID=tu_application_id_aqui
+
+# Configuración opcional
+BOT_PREFIX=!
+LOG_LEVEL=INFO
